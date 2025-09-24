@@ -38,9 +38,9 @@
             "skipRange": ">=1.17.0 <1.18.0"
         },
         {
-            "name": "openshift-pipelines-operator-rh.v5.0.5-685",
+            "name": "openshift-pipelines-operator-rh.v5.0.5-686",
             "replaces": "openshift-pipelines-operator-rh.v1.18.0",
-            "skipRange": ">=1.18.0 <5.0.5-685"
+            "skipRange": ">=1.18.0 <5.0.5-686"
         }
     ]
 }
@@ -170,9 +170,9 @@
     "package": "openshift-pipelines-operator-rh",
     "entries": [
         {
-            "name": "openshift-pipelines-operator-rh.v5.0.5-685",
+            "name": "openshift-pipelines-operator-rh.v5.0.5-686",
             "replaces": "openshift-pipelines-operator-rh.v1.18.0",
-            "skipRange": ">=1.18.0 <5.0.5-685"
+            "skipRange": ">=1.18.0 <5.0.5-686"
         }
     ]
 }
@@ -11190,9 +11190,9 @@
 }
 {
     "schema": "olm.bundle",
-    "name": "openshift-pipelines-operator-rh.v5.0.5-685",
+    "name": "openshift-pipelines-operator-rh.v5.0.5-686",
     "package": "openshift-pipelines-operator-rh",
-    "image": "quay.io/openshift-pipeline/pipelines-operator-bundle@sha256:9e052c355a049abf10fcbdf17b497ff974d75aa8b30251d58591991588661423",
+    "image": "quay.io/openshift-pipeline/pipelines-operator-bundle@sha256:eec5cab885825080d286e4ba3aad1a6a9a926556c9abba314a0ece7626a9ef75",
     "properties": [
         {
             "type": "olm.gvk",
@@ -11286,7 +11286,7 @@
             "type": "olm.package",
             "value": {
                 "packageName": "openshift-pipelines-operator-rh",
-                "version": "5.0.5-685"
+                "version": "5.0.5-686"
             }
         },
         {
@@ -11309,7 +11309,7 @@
                     "features.operators.openshift.io/token-auth-aws": "false",
                     "features.operators.openshift.io/token-auth-azure": "false",
                     "features.operators.openshift.io/token-auth-gcp": "false",
-                    "olm.skipRange": ">=1.19.0 <5.0.5-685",
+                    "olm.skipRange": ">=1.19.0 <5.0.5-686",
                     "operators.openshift.io/valid-subscription": "[\"OpenShift Container Platform\", \"OpenShift Platform Plus\"]",
                     "operators.operatorframework.io/builder": "operator-sdk-v1.37.0",
                     "operators.operatorframework.io/internal-objects": "[\"tektoninstallersets.operator.tekton.dev\", \"tektonconfigs.operator.tekton.dev\",\"tektonpipelines.operator.tekton.dev\",\"tektontriggers.operator.tekton.dev\",\"tektonaddons.operator.tekton.dev\", \"tektonhubs.operator.tekton.dev\", \"tektonresults.operator.tekton.dev\", \"tektonchains.operator.tekton.dev\", \"openshiftpipelinesascodes.operator.tekton.dev\", \"manualapprovalgates.operator.tekton.dev\",\"tektonpruners.operator.tekton.dev\"]",
@@ -11822,11 +11822,11 @@
     "relatedImages": [
         {
             "name": "IMAGE_ADDONS_CACHE_UPLOAD",
-            "image": "quay.io/openshift-pipeline/pipelines-cache-rhel9@sha256:8bcc250d12309b5b6c2f471d7ceed98df0097f65268459472e5d58d10c90edaf"
+            "image": "quay.io/openshift-pipeline/pipelines-cache-rhel9@sha256:03897097f7cec328a404de5236cd19aec6de1096d7b4f5bf8f46e3107f684dc3"
         },
         {
             "name": "IMAGE_ADDONS_CACHE_FETCH",
-            "image": "quay.io/openshift-pipeline/pipelines-cache-rhel9@sha256:8bcc250d12309b5b6c2f471d7ceed98df0097f65268459472e5d58d10c90edaf"
+            "image": "quay.io/openshift-pipeline/pipelines-cache-rhel9@sha256:03897097f7cec328a404de5236cd19aec6de1096d7b4f5bf8f46e3107f684dc3"
         },
         {
             "name": "IMAGE_CHAINS_TEKTON_CHAINS_CONTROLLER",
@@ -11850,19 +11850,19 @@
         },
         {
             "name": "IMAGE_PIPELINES_TEKTON_PIPELINES_CONTROLLER",
-            "image": "quay.io/openshift-pipeline/pipelines-controller-rhel9@sha256:c84e5d8fc5f8112f902de21e4d84ee7353e474a034678680809406f5f5e61b95"
+            "image": "quay.io/openshift-pipeline/pipelines-controller-rhel9@sha256:e1e4b10f03a4b22616ea90138968faad501990c695ad053854cbed0673ea5a43"
         },
         {
             "name": "IMAGE_PIPELINES_ARG__SHELL_IMAGE",
-            "image": "quay.io/openshift-pipeline/pipelines-entrypoint-rhel9@sha256:be4926f1d966b3cb63067410020fc5acea56b851ec440dbcb4677fafea4b3489"
+            "image": "quay.io/openshift-pipeline/pipelines-entrypoint-rhel9@sha256:c10e99a5b4c78a5d9855c81eca5eb442555942b4457c4d599f52147c8c2498ce"
         },
         {
             "name": "IMAGE_PIPELINES_ARG__ENTRYPOINT_IMAGE",
-            "image": "quay.io/openshift-pipeline/pipelines-entrypoint-rhel9@sha256:be4926f1d966b3cb63067410020fc5acea56b851ec440dbcb4677fafea4b3489"
+            "image": "quay.io/openshift-pipeline/pipelines-entrypoint-rhel9@sha256:c10e99a5b4c78a5d9855c81eca5eb442555942b4457c4d599f52147c8c2498ce"
         },
         {
             "name": "IMAGE_PIPELINES_TEKTON_EVENTS_CONTROLLER",
-            "image": "quay.io/openshift-pipeline/pipelines-events-rhel9@sha256:18820dec3bbc4ede579a3f0ce2811776e0ff7534f5591d2b84ff2c0b3f49908a"
+            "image": "quay.io/openshift-pipeline/pipelines-events-rhel9@sha256:19c8c1dde95e67ec015233c273192da5892d064364f49c785e964541667b6cf5"
         },
         {
             "name": "IMAGE_ADDONS_GIT_RUN",
@@ -11902,23 +11902,23 @@
         },
         {
             "name": "IMAGE_MAG_TEKTON_TASKGROUP_CONTROLLER",
-            "image": "quay.io/openshift-pipeline/pipelines-manual-approval-gate-controller-rhel9@sha256:a9bd4ecbdcda48d3f6b4518a0f014a6d9514dbebc65c1011f1decb112f2ef4c2"
+            "image": "quay.io/openshift-pipeline/pipelines-manual-approval-gate-controller-rhel9@sha256:ff2092dbda073b78f7039b6d33e4481ab3ec23eedba71325757986928c860708"
         },
         {
             "name": "IMAGE_MAG_MANUAL_APPROVAL",
-            "image": "quay.io/openshift-pipeline/pipelines-manual-approval-gate-webhook-rhel9@sha256:f401ac252a3773ea7095cde504c51b0c35815c18df787451cdd8314424d4a172"
+            "image": "quay.io/openshift-pipeline/pipelines-manual-approval-gate-webhook-rhel9@sha256:451859f67d3d8cc318001fdd58c5d7a1b6612150ca531f8f44571341198af7e0"
         },
         {
             "name": "IMAGE_PIPELINES_ARG__NOP_IMAGE",
-            "image": "quay.io/openshift-pipeline/pipelines-nop-rhel9@sha256:ccb4117bee9f75496a7e070bd8b5d3478f5db1faf852e95150972a98b81593f6"
+            "image": "quay.io/openshift-pipeline/pipelines-nop-rhel9@sha256:953ba3694b41fadc6c0efb99b13d67da0bca09d3546dfa32a9d6181d8e2777ef"
         },
         {
             "name": "IMAGE_ADDONS_OPC",
-            "image": "quay.io/openshift-pipeline/pipelines-opc-rhel9@sha256:1321e94f6ec6a4a4e6bfcc253151567710dab262b4d9cc58dbc23110208c903f"
+            "image": "quay.io/openshift-pipeline/pipelines-opc-rhel9@sha256:73253a2b14c49e171a01156baa89cd3b0fa93c44e44686e020fa24aabaa59339"
         },
         {
             "name": "",
-            "image": "quay.io/openshift-pipeline/pipelines-operator-bundle@sha256:9e052c355a049abf10fcbdf17b497ff974d75aa8b30251d58591991588661423"
+            "image": "quay.io/openshift-pipeline/pipelines-operator-bundle@sha256:eec5cab885825080d286e4ba3aad1a6a9a926556c9abba314a0ece7626a9ef75"
         },
         {
             "name": "IMAGE_PIPELINES_PROXY",
@@ -11950,7 +11950,7 @@
         },
         {
             "name": "IMAGE_PIPELINES_CONTROLLER",
-            "image": "quay.io/openshift-pipeline/pipelines-resolvers-rhel9@sha256:d237d9ea92d9023e3c0b151ff2ab54af256aa57b30ea8c35059a544938c85e31"
+            "image": "quay.io/openshift-pipeline/pipelines-resolvers-rhel9@sha256:0e95dc2ab98f6e702494c137f4f5fef7a8520369adc7b1a1cad0847b292d9e40"
         },
         {
             "name": "IMAGE_RESULTS_API",
@@ -11974,7 +11974,7 @@
         },
         {
             "name": "IMAGE_PIPELINES_ARG__SIDECARLOGRESULTS_IMAGE",
-            "image": "quay.io/openshift-pipeline/pipelines-sidecarlogresults-rhel9@sha256:cdce2a785b54bbe97742d75f46380a29eac8e73f6a6bf0739aedb6dabf8e949f"
+            "image": "quay.io/openshift-pipeline/pipelines-sidecarlogresults-rhel9@sha256:79682215482a5eb1dc2a5144484ccf5442b0256665bfb6bb33751bc390d92c90"
         },
         {
             "name": "IMAGE_TRIGGERS_TEKTON_TRIGGERS_CONTROLLER",
@@ -11994,11 +11994,11 @@
         },
         {
             "name": "IMAGE_PIPELINES_WEBHOOK",
-            "image": "quay.io/openshift-pipeline/pipelines-webhook-rhel9@sha256:4c975053566340cd278e74bc111c5962dc574109a769acdffe88f3d105a232b2"
+            "image": "quay.io/openshift-pipeline/pipelines-webhook-rhel9@sha256:4dfb2261403bbd4435437d8a49d607f4e0e8f0c7bc05668cbccb2b96dc67f14f"
         },
         {
             "name": "IMAGE_PIPELINES_ARG__WORKINGDIRINIT_IMAGE",
-            "image": "quay.io/openshift-pipeline/pipelines-workingdirinit-rhel9@sha256:4b89e33a47f8b0788e54893a3c721fce74c1b81127b2e3913fc05a3c3cf5f883"
+            "image": "quay.io/openshift-pipeline/pipelines-workingdirinit-rhel9@sha256:561d45106e4f7c9c85c74a3bbfbdc403114a96e87ca9eb4b715306126afcf844"
         },
         {
             "name": "IMAGE_HUB_TEKTON_HUB_DB",

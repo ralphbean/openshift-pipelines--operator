@@ -177,7 +177,7 @@
     {
       "schema": "olm.bundle",
       "name": "openshift-pipelines-operator-rh.v5.0.5-686",
-      "image": "quay.io/openshift-pipeline/pipelines-operator-bundle@sha256:9e052c355a049abf10fcbdf17b497ff974d75aa8b30251d58591991588661423"
+      "image": "quay.io/openshift-pipeline/pipelines-operator-bundle@sha256:eec5cab885825080d286e4ba3aad1a6a9a926556c9abba314a0ece7626a9ef75"
     },
     {
       "schema": "olm.bundle",
