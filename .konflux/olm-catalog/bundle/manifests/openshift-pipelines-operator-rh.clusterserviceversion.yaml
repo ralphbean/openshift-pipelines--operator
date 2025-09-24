@@ -18,7 +18,7 @@ metadata:
     features.operators.openshift.io/token-auth-aws: 'false'
     features.operators.openshift.io/token-auth-azure: 'false'
     features.operators.openshift.io/token-auth-gcp: 'false'
-    olm.skipRange: '>=1.19.0 <5.0.5-686'
+    olm.skipRange: '>=1.19.0 <5.0.5-687'
     operators.operatorframework.io/builder: operator-sdk-v1.37.0
     operators.operatorframework.io/internal-objects: '["tektoninstallersets.operator.tekton.dev", "tektonconfigs.operator.tekton.dev","tektonpipelines.operator.tekton.dev","tektontriggers.operator.tekton.dev","tektonaddons.operator.tekton.dev", "tektonhubs.operator.tekton.dev", "tektonresults.operator.tekton.dev", "tektonchains.operator.tekton.dev", "openshiftpipelinesascodes.operator.tekton.dev", "manualapprovalgates.operator.tekton.dev","tektonpruners.operator.tekton.dev"]'
     operators.operatorframework.io/project_layout: unknown
@@ -30,7 +30,7 @@ metadata:
     operatorframework.io/arch.arm64: supported
     operatorframework.io/arch.ppc64le: supported
     operatorframework.io/arch.s390x: supported
-  name: openshift-pipelines-operator-rh.v5.0.5-686
+  name: openshift-pipelines-operator-rh.v5.0.5-687
   namespace: placeholder
 spec:
   apiservicedefinitions: {}
@@ -1205,7 +1205,7 @@ spec:
                       - name: METRICS_DOMAIN
                         value: tekton.dev/operator
                       - name: VERSION
-                        value: 5.0.5-686
+                        value: 5.0.5-687
                       - name: AUTOINSTALL_COMPONENTS
                         valueFrom:
                           configMapKeyRef:
@@ -1245,7 +1245,7 @@ spec:
                       - name: IMAGE_PIPELINES_CONTROLLER
                         value: quay.io/openshift-pipeline/pipelines-resolvers-rhel9@sha256:0e95dc2ab98f6e702494c137f4f5fef7a8520369adc7b1a1cad0847b292d9e40
                       - name: IMAGE_PIPELINES_TEKTON_EVENTS_CONTROLLER
-                        value: quay.io/openshift-pipeline/pipelines-events-rhel9@sha256:19c8c1dde95e67ec015233c273192da5892d064364f49c785e964541667b6cf5
+                        value: registry.redhat.io/openshift-pipelines/pipelines-events-rhel9@
                       - name: IMAGE_PIPELINES_ARG__ENTRYPOINT_IMAGE
                         value: quay.io/openshift-pipeline/pipelines-entrypoint-rhel9@sha256:c10e99a5b4c78a5d9855c81eca5eb442555942b4457c4d599f52147c8c2498ce
                       - name: IMAGE_PIPELINES_ARG__GIT_IMAGE
@@ -1491,7 +1491,7 @@ spec:
       name: IMAGE_PIPELINES_WEBHOOK
     - image: quay.io/openshift-pipeline/pipelines-resolvers-rhel9@sha256:0e95dc2ab98f6e702494c137f4f5fef7a8520369adc7b1a1cad0847b292d9e40
       name: IMAGE_PIPELINES_CONTROLLER
-    - image: quay.io/openshift-pipeline/pipelines-events-rhel9@sha256:19c8c1dde95e67ec015233c273192da5892d064364f49c785e964541667b6cf5
+    - image: registry.redhat.io/openshift-pipelines/pipelines-events-rhel9@
       name: IMAGE_PIPELINES_TEKTON_EVENTS_CONTROLLER
     - image: quay.io/openshift-pipeline/pipelines-entrypoint-rhel9@sha256:c10e99a5b4c78a5d9855c81eca5eb442555942b4457c4d599f52147c8c2498ce
       name: IMAGE_PIPELINES_ARG__ENTRYPOINT_IMAGE
@@ -1605,5 +1605,5 @@ spec:
       name: IMAGE_ADDONS_MAVEN_GOALS
     - image: quay.io/openshift-pipeline/pipelines-console-plugin-rhel9@sha256:aba7a9bf9f94e0428ee3fa11ad62aa2e0b1a3c0afba3266834e938efa932e0e9
       name: IMAGE_PIPELINES_CONSOLE_PLUGIN
-  replaces: openshift-pipelines-operator-rh.v5.0.5-685
-  version: 5.0.5-686
+  replaces: openshift-pipelines-operator-rh.v5.0.5-686
+  version: 5.0.5-687
